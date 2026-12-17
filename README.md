@@ -1,15 +1,19 @@
 <!-- AMAN SHARMA • GITHUB PROFILE -->
 <div align="center">
-  <img width="100%" alt="Aman Sharma" src="https://capsule-render.vercel.app/api?type=waving&amp;height=250&amp;color=0:020617,35:312E81,70:0E7490,100:22D3EE&amp;text=AMAN%20SHARMA&amp;fontSize=62&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;animation=fadeIn&amp;desc=INTERFACES%20%2F%20SYSTEMS%20%2F%20OPEN%20SOURCE&amp;descSize=18&amp;descAlignY=60" />
-  <a href="https://github.com/amansharmareal"><img width="95%" alt="Frontend developer, full-stack engineering, automation and real-time systems" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=65&amp;lines=Frontend+Developer;Full-Stack+Engineering;Real-Time+Applications;Automation+%26+Scalable+Systems;Build+with+Purpose.+Engineer+with+Precision." /></a>
-  <h1>Aman Sharma <sub> / @amansharmareal</sub></h1>
-  <p><strong>From thoughtful interfaces to resilient real-time systems.</strong></p>
-  <p>India 🇮🇳 · Computer Science Engineering · Open Source</p>
+  <img width="100%" alt="Aman Sharma" src="https://capsule-render.vercel.app/api?type=venom&amp;height=290&amp;color=0:020617,35:4C1D95,70:0891B2,100:22D3EE&amp;text=AMAN%20SHARMA&amp;fontSize=66&amp;fontColor=FFFFFF&amp;fontAlignY=43&amp;animation=twinkling&amp;desc=OPEN%20SOURCE%20%2F%20REAL-TIME%20ENGINEERING&amp;descSize=18&amp;descAlignY=60" />
+  <a href="https://github.com/amansharmareal"><img width="95%" alt="Frontend developer, full-stack engineering, automation and real-time systems" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;duration=2200&amp;pause=700&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=65&amp;lines=Frontend+Developer;Full-Stack+Engineering;Real-Time+Applications;Automation+%26+Scalable+Systems;Build+with+Purpose.+Engineer+with+Precision." /></a>
+  <h1>Aman Sharma</h1>
+  <p><sub>DEVELOPER PORTFOLIO &nbsp; / &nbsp; ENGINEERING JOURNAL</sub></p>
+  <p><code>INDIA / SOFTWARE ENGINEERING / OPEN SOURCE</code></p>
+  <p><strong>Design the experience. Engineer the system. Refine every detail.</strong></p>
+  <p>Computer Science Engineering · @amansharmareal</p>
   <p><a href="#01--developer-profile">About</a> · <a href="#02--technology-arsenal">Stack</a> · <a href="#03--selected-projects">Projects</a> · <a href="#organizations--ecosystem">Organizations</a> · <a href="#04--github-intelligence">Analytics</a> · <a href="#07--connect--collaborate">Collaborate</a></p>
   <a href="https://github.com/amansharmareal"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=amansharmareal&amp;label=PROFILE+VIEWS&amp;color=0891B2&amp;style=for-the-badge" /></a>
   <a href="https://github.com/amansharmareal?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/amansharmareal?label=FOLLOWERS&amp;style=for-the-badge&amp;color=0E7490&amp;labelColor=0D1117" /></a>
   <a href="https://github.com/amansharmareal?tab=repositories"><img alt="Stars" src="https://img.shields.io/github/stars/amansharmareal?style=for-the-badge&amp;label=STARS&amp;color=0891B2&amp;labelColor=0D1117" /></a>
-</div><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&amp;height=3&amp;color=0:020617,50:22D3EE,100:020617" />01 / Developer profile
+</div><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&amp;height=3&amp;color=0:020617,25:7C3AED,50:22D3EE,75:0891B2,100:312E81" />01 / Developer profile
+BUILD WITH PURPOSE. ENGINEER WITH PRECISION.
+
 I'm Aman Sharma, a developer and third-year Computer Science Engineering diploma student based in India. I enjoy transforming complex ideas into intuitive web experiences and practical software tools.
 
 My interests span frontend development, full-stack engineering, real-time applications, automation and scalable infrastructure. I focus on clean architecture, responsive design, performance and operational reliability.
@@ -26,6 +30,7 @@ Responsive interfaces	Asynchronous workflows	Clean architecture
 Interactive applications	Audio and real-time systems	Performance optimization
 Developer experience	Scalable deployment	Operational reliability
 02 / Technology arsenal
+<sub>THE TOOLKIT / FROM INTERFACE TO INFRASTRUCTURE</sub>
 <div align="center">
 <table>
 <tr><td align="center"><strong>Languages</strong><br/>JavaScript · TypeScript · Python</td><td align="center"><img alt="JavaScript, TypeScript, Python" src="https://skillicons.dev/icons?i=js,ts,py&amp;theme=dark" /></td></tr>
@@ -33,7 +38,39 @@ Developer experience	Scalable deployment	Operational reliability
 <tr><td align="center"><strong>Databases</strong><br/>MongoDB · PostgreSQL · MySQL · SQLite</td><td align="center"><img alt="MongoDB, PostgreSQL, MySQL, SQLite" src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite&amp;theme=dark" /></td></tr>
 <tr><td align="center"><strong>Infrastructure &amp; DevOps</strong><br/>Linux · Docker · PM2 · Git</td><td align="center"><img alt="Linux, Docker, Git" src="https://skillicons.dev/icons?i=linux,docker,git&amp;theme=dark" /><br/><img alt="PM2" src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&amp;logo=pm2&amp;logoColor=white" /></td></tr>
 </table>
-</div><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&amp;height=3&amp;color=0:020617,50:22D3EE,100:020617" />03 / Selected projects
+</div><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&amp;height=3&amp;color=0:020617,25:7C3AED,50:22D3EE,75:0891B2,100:312E81" />Organizations / Ecosystem
+<div align="center">
+  <img width="90%" alt="CONNECTED BY CODE / BUILT FOR REAL-TIME EXPERIENCES" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=16&amp;duration=2800&amp;pause=1200&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=40&amp;lines=CONNECTED+BY+CODE%3BBUILT+FOR+REAL-TIME+EXPERIENCES" />
+</div>Two organization hubs. Explore the people, repositories and engineering behind the projects.
+
+<div align="center">
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/moodymusic-labs"><img src="https://github.com/moodymusic-labs.png?size=160" width="112" alt="Moody Music Labs avatar" /></a>
+<h3><a href="https://github.com/moodymusic-labs">Moody Music Labs</a></h3>
+<p><code>AUDIO</code> · <code>ENGINEERING</code></p>
+<p>Explore music-oriented software and audio engineering projects.</p>
+<p><a href="https://github.com/orgs/moodymusic-labs/repositories"><img alt="Public repositories" src="https://img.shields.io/badge/Explore-repositories-0891B2?style=for-the-badge&amp;logo=github" /></a></p>
+<p><a href="https://github.com/moodymusic-labs">Overview</a> · <a href="https://github.com/orgs/moodymusic-labs/people">People</a> · <a href="https://github.com/orgs/moodymusic-labs/repositories">Repositories</a></p>
+<p><a href="https://github.com/orgs/moodymusic-labs/repositories"><img alt="Public repository count" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2Fmoodymusic-labs&amp;query=%24.public_repos&amp;label=PUBLIC%20REPOS&amp;color=0891B2&amp;style=flat-square" /></a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/ofirabot"><img src="https://github.com/ofirabot.png?size=160" width="112" alt="Ofira avatar" /></a>
+<h3><a href="https://github.com/ofirabot">Ofira</a></h3>
+<p><code>DISCORD</code> · <code>REAL-TIME SYSTEMS</code></p>
+<p>Explore Discord music applications and real-time audio infrastructure.</p>
+<p><a href="https://github.com/orgs/ofirabot/repositories"><img alt="Public repositories" src="https://img.shields.io/badge/Explore-repositories-7C3AED?style=for-the-badge&amp;logo=github" /></a></p>
+<p><a href="https://github.com/ofirabot">Overview</a> · <a href="https://github.com/orgs/ofirabot/people">People</a> · <a href="https://github.com/orgs/ofirabot/repositories">Repositories</a></p>
+<p><a href="https://github.com/orgs/ofirabot/repositories"><img alt="Public repository count" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2Fofirabot&amp;query=%24.public_repos&amp;label=PUBLIC%20REPOS&amp;color=0891B2&amp;style=flat-square" /></a></p>
+</td>
+</tr>
+</table>
+</div>Explore the organizations, discover their public repositories, and follow their development directly on GitHub.
+03 / Selected projects
+<div align="center">
+  <img width="90%" alt="FROM IDEAS TO IMPLEMENTATION / BUILDING WITH PURPOSE" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=16&amp;duration=2800&amp;pause=1200&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=40&amp;lines=FROM+IDEAS+TO+IMPLEMENTATION%3BBUILDING+WITH+PURPOSE" />
+</div><sub>PROJECT SPOTLIGHT / EXPLORE THE CODE</sub>
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -63,56 +100,65 @@ Developer experience	Scalable deployment	Operational reliability
 <p><strong>Focus:</strong> Audio engineering · Automation · Performance · Reliability</p>
 <a href="https://github.com/ofirabot">Explore Ofira organization</a>
 </td></tr>
-</table>Organizations / Ecosystem
-<div align="center">
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/moodymusic-labs"><img src="https://github.com/moodymusic-labs.png?size=160" width="88" alt="Moody Music Labs avatar" /></a>
-<h3><a href="https://github.com/moodymusic-labs">Moody Music Labs</a></h3>
-<p><code>AUDIO</code> · <code>ENGINEERING</code></p>
-<p><a href="https://github.com/moodymusic-labs?tab=repositories"><img alt="Public repositories" src="https://img.shields.io/badge/Explore-repositories-0891B2?style=for-the-badge&amp;logo=github" /></a></p>
-<p><a href="https://github.com/moodymusic-labs">Organization overview</a></p>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/ofirabot"><img src="https://github.com/ofirabot.png?size=160" width="88" alt="Ofira avatar" /></a>
-<h3><a href="https://github.com/ofirabot">Ofira</a></h3>
-<p><code>DISCORD</code> · <code>REAL-TIME SYSTEMS</code></p>
-<p><a href="https://github.com/ofirabot?tab=repositories"><img alt="Public repositories" src="https://img.shields.io/badge/Explore-repositories-7C3AED?style=for-the-badge&amp;logo=github" /></a></p>
-<p><a href="https://github.com/ofirabot">Organization overview</a></p>
-</td>
-</tr>
-</table>
-</div>Explore the organizations, discover their public repositories, and follow their development directly on GitHub.
-
+</table>Repository observatory
+Repository	Activity	Open issues	Latest release
+UnkxWyno Mirror			
+Ravelink			
+<sub>Repository badges report public metadata; a missing release may display as unavailable.</sub>
 04 / GitHub intelligence
+<sub>DEVELOPER TELEMETRY / PUBLIC GITHUB DATA</sub>
+
 Repositories · Contribution history · Stars
 <div align="center">
-  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=amansharmareal&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=22D3EE&amp;text_color=CBD5E1&amp;icon_color=22D3EE&amp;rank_icon=github&amp;include_all_commits=true" />
-  <img width="49%" alt="Repository language statistics" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amansharmareal&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=22D3EE&amp;text_color=CBD5E1&amp;langs_count=6" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=amansharmareal&amp;show_icons=true&amp;hide_border=false&amp;bg_color=FFFFFF&amp;border_color=CBD5E1&amp;title_color=075985&amp;text_color=334155&amp;icon_color=0E7490&amp;rank_icon=percentile&amp;show=prs_merged&amp;include_all_commits=true" />
+    <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=amansharmareal&amp;show_icons=true&amp;hide_border=false&amp;bg_color=0D1117&amp;border_color=312E81&amp;title_color=22D3EE&amp;text_color=CBD5E1&amp;icon_color=22D3EE&amp;rank_icon=percentile&amp;show=prs_merged&amp;include_all_commits=true" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=amansharmareal&amp;layout=compact&amp;hide_border=false&amp;bg_color=FFFFFF&amp;border_color=CBD5E1&amp;title_color=075985&amp;text_color=334155&amp;langs_count=6" />
+    <img width="49%" alt="Repository language statistics" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amansharmareal&amp;layout=compact&amp;hide_border=false&amp;bg_color=0D1117&amp;border_color=312E81&amp;title_color=22D3EE&amp;text_color=CBD5E1&amp;langs_count=6" />
+  </picture>
   <br/><br/>
-  <img width="85%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=amansharmareal&amp;hide_border=true&amp;background=0D1117&amp;ring=22D3EE&amp;fire=22D3EE&amp;currStreakLabel=22D3EE&amp;sideLabels=CBD5E1&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=94A3B8&amp;stroke=164E63" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=amansharmareal&amp;hide_border=false&amp;background=FFFFFF&amp;ring=0891B2&amp;fire=7C3AED&amp;currStreakLabel=075985&amp;sideLabels=334155&amp;currStreakNum=0F172A&amp;sideNums=0F172A&amp;dates=475569&amp;stroke=CBD5E1" />
+    <img width="85%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=amansharmareal&amp;hide_border=false&amp;background=0D1117&amp;ring=22D3EE&amp;fire=22D3EE&amp;currStreakLabel=22D3EE&amp;sideLabels=CBD5E1&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=94A3B8&amp;stroke=164E63" />
+  </picture>
 </div>05 / Engineering activity timeline
 <div align="center">
-  <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=amansharmareal&amp;bg_color=0D1117&amp;color=CBD5E1&amp;line=22D3EE&amp;point=FFFFFF&amp;area=true&amp;area_color=0E7490&amp;hide_border=true&amp;title_color=22D3EE&amp;custom_title=Engineering%20Activity%20Timeline" />
+  <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=amansharmareal&amp;bg_color=0D1117&amp;color=CBD5E1&amp;line=22D3EE&amp;point=FFFFFF&amp;area=true&amp;area_color=4C1D95&amp;hide_border=false&amp;title_color=22D3EE&amp;custom_title=Engineering%20Activity%20Timeline" />
   <img width="100%" alt="Contribution summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amansharmareal&amp;theme=github_dark" />
+</div><details>
+<summary><b>Deep dive / Language and coding-hour analytics</b></summary><div align="center">
   <img width="49%" alt="Repositories per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amansharmareal&amp;theme=github_dark" />
   <img width="49%" alt="Most committed languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amansharmareal&amp;theme=github_dark" />
   <img width="49%" alt="Detailed activity statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amansharmareal&amp;theme=github_dark" />
   <img width="49%" alt="Contribution hours in IST" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amansharmareal&amp;theme=github_dark&amp;utcOffset=5.5" />
+</div></details><div align="center">
   <p><sub>API-backed visualizations reflect available GitHub data. Updates depend on provider caching; language statistics reflect repository activity rather than a declared skill list.</sub></p>
-</div><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&amp;height=3&amp;color=0:020617,50:22D3EE,100:020617" /><details>
+</div><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&amp;height=3&amp;color=0:020617,25:7C3AED,50:22D3EE,75:0891B2,100:312E81" /><details>
 <summary><b>Explore more activity on GitHub</b></summary>- Contribution calendar and public activity
 - Recently updated repositories
 - Starred repositories
 </details>06 / Engineering philosophy
+System blueprint
+                     EXPERIENCE LAYER
+                   React / User Interface
+                             |
+                     APPLICATION LAYER
+                       Node.js / API
+                      /              \
+              DATA LAYER         ASYNC WORKERS
+             SQL / MongoDB       Real-time services
+                      \              /
+                  OPERATIONS & RELIABILITY
+                    Linux / Docker / PM2
 A conceptual architecture I aim to build toward — not a claim about deployed infrastructure.
 Layer	Architecture	Responsibility
 01	React interface → Node.js API	Responsive user experiences
 02	API → Data layer	Persistent application state
 03	API → Async workers → Real-time services	Background processing and audio workflows
 04	API + workers + services → Observability	Monitoring and operational reliability
-Engineering interests: responsive interfaces, asynchronous processing, resilient audio systems, caching, automation and scalable deployment.
+Engineering interests: responsive interfaces, asynchronous processing, resilient audio systems, caching, automation and scalable deployment.		
 <div align="center">
 <table><tr>
 <td align="center"><strong>01</strong><br/>PERFORMANCE</td>
@@ -121,7 +167,13 @@ Engineering interests: responsive interfaces, asynchronous processing, resilient
 <td align="center"><strong>04</strong><br/>SIMPLICITY</td>
 </tr></table>
 <p><em>Great software is not just written. It is engineered.</em></p>
-</div>07 / Connect & collaborate
+</div>Open-source collaboration interests
+Build	Improve	Collaborate
+Developer tools and web experiences	Performance and reliability	Issues and pull requests
+Audio and real-time applications	Documentation and testing	Architecture discussions
+07 / Connect & collaborate
+Good software starts with curiosity and gets better through collaboration.
+
 <div align="center">
   <p>Open to collaborating on developer tools, thoughtful frontend experiences, automation and real-time applications.</p>
   <p><a href="https://github.com/moodymusic-labs">Moody Music Labs</a> · <a href="https://github.com/ofirabot">Ofira</a></p>
@@ -129,9 +181,49 @@ Engineering interests: responsive interfaces, asynchronous processing, resilient
   <br/><br/>
   <img width="85%" alt="Always learning. Always building. Always evolving." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;duration=3000&amp;pause=1200&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Always+learning.;Always+building.;Always+evolving." />
   <p><a href="https://github.com/amansharmareal?tab=repositories">Explore my work</a> · <a href="https://github.com/amansharmareal?tab=following">Discover developers</a></p>
-  <p><sub>Designed and maintained by Aman Sharma.</sub></p>
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;height=130&amp;section=footer&amp;color=0:020617,50:0E7490,100:7C3AED" />
+  <p><sub>DESIGN / DEVELOP / ENGINEER — Aman Sharma</sub></p>
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;height=150&amp;section=footer&amp;color=0:020617,50:0E7490,100:7C3AED" />
 </div>
+
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+Pasted text(4).txtDocument
+fix all errors
+Worked for 29s
+I found the main problem in your GitHub README: it contains corrupted Markdown formatting, improperly separated HTML sections, missing table syntax, incorrect heading structures and accidentally copied browser session data.
+
+I'll preserve your existing premium design, animations, projects, organizations, technology stack and GitHub analytics while correcting the source.
+
+Important: Your original file also contains private account-related metadata. Do not upload that original file to GitHub.
+Corrected README — ready to use
+README.md
+Complete GitHub profile · Corrected source13.98 KB · No placeholders
+Validated HTML
+Download corrected README.md
+Errors fixed
+Component	Status
+HTML tag nesting	Validated
+Markdown syntax	Corrected
+Section headings	Fixed
+Navigation anchors	Fixed
+Markdown tables	Reconstructed
+YAML code block	Fixed
+Collapsible sections	Fixed
+Organization repository links	Corrected
+Unnecessary browser data	Removed
+Private account metadata	Removed
+Original visual design	Preserved
+Installation
+1. Download the corrected README.md.
+2. Open your GitHub profile repository.
+3. Replace your existing README.md completely.
+4. Preview and commit the changes.
+No additional configuration or credentials are required. All existing projects, organizations, animations, badges, analytics cards and contribution graphs are retained.
+
+The local HTML validation passed. External image providers and repository availability have not been live-tested, so third-party API outages may still affect individual statistics cards.
+README.md
 
     To pick up a draggable item, press the space bar.
     While dragging, use the arrow keys to move the item.
@@ -145,6 +237,5 @@ $RC=function(a,b){if(b=document.getElementById(b))(a=document.getElementById(a))
     Press space again to drop the item in its new position, or press escape to cancel.
   
 
-
-
+ 
 Instant
