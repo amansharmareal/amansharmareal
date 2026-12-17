@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 128" role="img" aria-labelledby="title desc">
+  <title id="title">Build with purpose</title>
+  <desc id="desc">Always learning, always building, always evolving.</desc>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#61E8CC"/>
+      <stop offset="1" stop-color="#65A9FF"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#B5D3D8" fill-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="128" rx="20" fill="#0B1117"/>
+  <rect width="1120" height="128" rx="20" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1118" height="126" rx="19" fill="none" stroke="#24343C"/>
+  <path d="M1 127H1119" stroke="url(#line)" stroke-width="2" stroke-dasharray="180 940">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1120" dur="6s" repeatCount="indefinite"/>
+  </path>
+  <text x="40" y="58" fill="#F0F6F6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="1.8">BUILD WITH PURPOSE.</text>
+  <text x="40" y="91" fill="#9FB2B7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15">Always learning. Always building. Always evolving.</text>
+  <g transform="translate(995 64)">
+    <circle r="17" fill="#11221F" stroke="#28574F"/>
+    <path d="M-7 1l5 5L8-5" fill="none" stroke="#61E8CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle r="24" fill="none" stroke="#61E8CC" stroke-opacity=".35" stroke-dasharray="3 7">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

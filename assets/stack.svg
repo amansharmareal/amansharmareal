@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 264" role="img" aria-labelledby="title desc">
+  <title id="title">Aman Sharma’s engineering toolkit</title>
+  <desc id="desc">Languages: JavaScript, TypeScript, Python. Runtime: React, Node.js. Data: MongoDB, PostgreSQL, MySQL, SQLite. Tools: Linux, Docker, PM2, Git.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#61E8CC"/>
+      <stop offset="1" stop-color="#65A9FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="264" rx="22" fill="#0B1117"/>
+  <rect x="1" y="1" width="1118" height="262" rx="21" fill="none" stroke="#24343C"/>
+  <text x="32" y="35" fill="#70EBD2" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.8">THE TOOLKIT / 04 DOMAINS</text>
+  <path d="M32 52H1088" stroke="#263941"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="32" y="87" fill="#82999F" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.3">01</text>
+    <text x="72" y="87" fill="#DCE8E9" font-size="15" font-weight="600">LANGUAGES</text>
+    <g font-size="12" fill="#C0CFD1">
+      <rect x="260" y="65" width="128" height="32" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="278" y="85">JavaScript</text>
+      <rect x="400" y="65" width="128" height="32" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="420" y="85">TypeScript</text>
+      <rect x="540" y="65" width="96" height="32" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="564" y="85">Python</text>
+    </g>
+    <path d="M32 110H1088" stroke="#1B2A30"/>
+    <text x="32" y="145" fill="#82999F" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.3">02</text>
+    <text x="72" y="145" fill="#DCE8E9" font-size="15" font-weight="600">RUNTIME</text>
+    <g font-size="12" fill="#C0CFD1">
+      <rect x="260" y="123" width="82" height="32" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="282" y="143">React</text>
+      <rect x="354" y="123" width="96" height="32" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="377" y="143">Node.js</text>
+    </g>
+    <path d="M32 168H1088" stroke="#1B2A30"/>
+    <text x="32" y="203" fill="#82999F" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.3">03</text>
+    <text x="72" y="203" fill="#DCE8E9" font-size="15" font-weight="600">DATA</text>
+    <g font-size="12" fill="#C0CFD1">
+      <rect x="260" y="181" width="103" height="32" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="276" y="201">MongoDB</text>
+      <rect x="375" y="181" width="123" height="32" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="389" y="201">PostgreSQL</text>
+      <rect x="510" y="181" width="78" height="32" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="528" y="201">MySQL</text>
+      <rect x="600" y="181" width="78" height="32" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="615" y="201">SQLite</text>
+    </g>
+    <path d="M32 226H1088" stroke="#1B2A30"/>
+    <text x="32" y="249" fill="#82999F" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.3">04</text>
+    <text x="72" y="249" fill="#DCE8E9" font-size="15" font-weight="600">OPERATIONS</text>
+    <g font-size="12" fill="#C0CFD1">
+      <rect x="260" y="227" width="72" height="30" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="278" y="246">Linux</text>
+      <rect x="344" y="227" width="84" height="30" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="363" y="246">Docker</text>
+      <rect x="440" y="227" width="68" height="30" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="458" y="246">PM2</text>
+      <rect x="520" y="227" width="58" height="30" rx="8" fill="#111D23" stroke="#2A3E45"/><text x="535" y="246">Git</text>
+    </g>
+  </g>
+  <path d="M1067 65v188" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+</svg>
