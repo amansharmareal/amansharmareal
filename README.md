@@ -107,16 +107,11 @@ Repositories · Contribution history · Stars
 - Starred repositories
 </details>06 / Engineering philosophy
 A conceptual architecture I aim to build toward — not a claim about deployed infrastructure.
-```mermaid
-flowchart LR
-    UI[React interface] --> API[Node.js application]
-    API --> DB[(Data layer)]
-    API --> W[Async workers]
-    W --> RT[Real-time services]
-    API -.-> OBS[Observability]
-    W -.-> OBS
-    RT -.-> OBS
-```
+Layer	Architecture	Responsibility
+01	React interface → Node.js API	Responsive user experiences
+02	API → Data layer	Persistent application state
+03	API → Async workers → Real-time services	Background processing and audio workflows
+04	API + workers + services → Observability	Monitoring and operational reliability
 Engineering interests: responsive interfaces, asynchronous processing, resilient audio systems, caching, automation and scalable deployment.
 <div align="center">
 <table><tr>
